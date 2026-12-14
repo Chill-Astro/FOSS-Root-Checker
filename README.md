@@ -14,7 +14,7 @@ FOSS Root Checker is an **Open-Source** ***Root Checker*** **ANDROID APP** for *
 
 **Requirements** : `Android 7 and Higher`
 
-An Online Version of the App's Guide is given [here](https://github.com/Chill-Astro/Android-Rooting-Guide).
+An Online Version of the App's Guide is given [here](https://chill-astro.github.io/android-rooting-guide/).
 
 _- TRUSTED SOURCES -_
 
