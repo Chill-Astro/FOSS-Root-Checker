@@ -46,7 +46,7 @@ For Privacy of course! Let me break this down in simple terms :
 
 ---
 
-## How it works? 
+## How She Works? 
 
 > [!NOTE]
 > All checks are performed on a background thread (`Dispatchers.IO`) to ensure your device remains responsive during the scan.
