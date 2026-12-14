@@ -59,15 +59,15 @@ For Privacy of course! Let me break this down in simple terms :
 
 ## Key Features :
 
-- Ultra Low Footprint of ~2MB! ✅
-- Privacy First Design with full transparency. ✅
-- Reduced Animations Enforced on Low end Devices ( if RAM < 4 GB ). ✅
-- No Ads, In-App Purchases and no Data Collection. ✅
-- Modern Material UI with Monet Theming. ✅
-- Support for Android 7+ Devices. ✅
-- Monochrome Mode for Minimalists. ✅
-- Works with Magisk, KernelSU, KSU Forks, APatch and older Methods ✅
-- Thorough Guidance provided on Rooting and Unlocking Bootloader. ✅
+- **Ultra Low Footprint** of **~2MB**! ✅
+- **Privacy First Design** with full transparency. ✅
+- **Reduced Animations** Enforced on Low end Devices `( if RAM < 4 GB )`. ✅
+- **No Ads**, **In-App Purchases** and **No Data Collection**. ✅
+- **Modern Material 3 Expressive UI** with **Monet Theming**. ✅
+- Support for **Android 7+** Devices. ✅
+- `Monochrome Mode` for Minimalists. ✅
+- Works with **Magisk**, **KernelSU**, **KSU Forks**, **APatch** and older Methods ✅
+- **Thorough Guidance Provided** on **Rooting** and **Unlocking Bootloader**. ✅
 
 ---    
 
